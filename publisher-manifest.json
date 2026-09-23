@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "73bde27c5c1bda21d26d1d3f",
+  "owner": "efqpmqbd",
+  "repo": "page-e3dbd876690e78823260e325",
+  "title": "流浪地球",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e3dbd876690e78823260e325",
+      "a": "流浪地球",
+      "b": "机场官网线路发布页",
+      "entity": "流浪地球",
+      "brand": "流浪地球",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "357a87a8b43dc196f66f0f6818c7b4edb5c14d5a84f99ea4bc3c431ae9634689",
+      "content": {
+        "primary_entity": "流浪地球",
+        "keyword1": "流浪地球",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档方案，月付从 ¥15 起，年付分别低至 ¥150/年、¥350/年与 ¥850/年。基础版含每月 100GB 流量与 3 台设备，旗舰版升级至 300GB 流量、5 台设备与 IPLC 专线游戏加速优化，团队版则覆盖 1000GB 流量与 20 台设备。选择时按同时在线设备数与月流量需求匹配档位，再决定月付或年付周期。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选择档位",
+          "AI_HERO_INTRO": "流浪地球是一款面向多设备用户的海外加速器，提供三档订阅方案与多平台客户端。月付灵活、年付更省，可按流量、设备数与线路偏好挑出合适方案，再依客户端文档完成订阅配置。",
+          "AI_VISUAL_TITLE": "流浪地球订阅方案一览",
+          "AI_HIGHLIGHT_1": "三档方案覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "每月 100GB 起，最高 1000GB",
+          "AI_HIGHLIGHT_3": "年付按比例下调月均成本",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度与订阅周期三个角度挑选合适的方案。",
+          "AI_FEATURES_TITLE": "订阅方案的选择维度",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，先数清常用终端再定档。",
+          "AI_FEATURE_TITLE_2": "按流量需求匹配",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合轻量浏览，300GB 兼顾流媒体，1000GB 面向多人与高带宽场景。",
+          "AI_FEATURE_TITLE_3": "月付与年付周期",
+          "AI_FEATURE_TEXT_3": "月付 ¥15 起随用随停，年付 ¥150 起把月均成本压到更低，按使用周期取舍即可。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLIENTS_INTRO": "不同设备对应不同客户端，订阅链接可在同一账号下的多台设备导入使用。Windows 与 macOS 可用桌面客户端，Android 与 iOS 用移动客户端，路由器及部分电视盒可参考对应文档配置。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，100GB 流量与 3 台设备，年付 ¥150；旗舰版 ¥35/月，300GB 流量、5 台设备与 IPLC 专线加速，年付 ¥350；团队版 ¥85/月，1000GB 流量与 20 台设备，年付 ¥850。先看设备数量与月流量，再决定付费周期。",
+          "AI_GUIDE_TITLE": "订阅使用三步走",
+          "AI_GUIDE_INTRO": "按选服务、查适配、配订阅的顺序完成设置。",
+          "AI_STEP_TITLE_1": "选定服务方案",
+          "AI_STEP_TEXT_1": "比较三档方案的流量、设备数与价格，确定基础版、旗舰版或团队版，并选择月付或年付。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与客户端支持情况，逐一对照桌面、移动或路由器的配置说明。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_STEP_TEXT_3": "获取订阅链接后，按对应客户端文档导入，同一账号可在允许的设备数量内重复配置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐应该怎么选？",
+          "AI_FAQ_ANSWER_1": "先看常用设备数量：1 至 3 台选基础版，4 至 5 台选旗舰版，多人共享或超过 5 台选团队版。再看月流量需求，300GB 以上建议旗舰版起步。",
+          "AI_FAQ_QUESTION_2": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，相当于每月 ¥12.5；旗舰版 ¥350/年，每月约 ¥29；团队版 ¥850/年，每月约 ¥71。长期使用年付把月均成本降下来。",
+          "AI_FAQ_QUESTION_3": "同一账号能登录几台设备？",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出数量时可关闭不用的设备，或升级到更高档方案。",
+          "AI_FAQ_QUESTION_4": "订阅链接如何在客户端导入？",
+          "AI_FAQ_ANSWER_4": "在账户内获取订阅链接后，打开对应平台的客户端，将链接粘贴到订阅或配置导入位置并保存，随后刷新节点列表即可使用。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线有什么作用？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线主要针对游戏与实时通信优化，降低普通线路的绕行与波动，适合对延迟敏感的场景；日常浏览使用普通节点池亦可满足。",
+          "AI_CLOSING_TITLE": "挑一档适合的订阅",
+          "AI_CLOSING_TEXT": "按设备数量与月流量确定档位，再依客户端文档完成订阅导入。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "agjihdn.cn",
+    "host": "agjihdn.cn"
+  },
+  "file_hashes": {
+    "index.html": "caad2e1b704197e433359d03c9c8ea0eb6e70308b513e055facb97763c46d4f2",
+    "sitemap.xml": "391d40e5f7f1ca2f2eadcc48a99d7de45feab4eb08c3977b05b9e110292782c8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8487f48b5b8e3abe66ab52b8e18d69dcb835c3f40d11c7e2952315e8b706cb59",
+    "robots.txt": "1f98968ae5496021f886521db57d286e59cde4743fc25aedd6b2dd304c5d0ab6",
+    "93a4e29e013c5b15e20e057c1458c457.txt": "d1a51afbf41fd99e4ad1c46d5ba9111a6aac10574cd2dc9c066a3744b854871d"
+  },
+  "revision": "7843f900297a10e6482dca0c26ce64d836f245b59acd6c9477ffdfd0aa0d4a23"
+}
